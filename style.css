@@ -121,3 +121,15 @@ body {
   .lang:hover {
     color: #7E7E82; 
   }
+
+  @media (max-height: 880px) {
+  .mainMenu__contacts {
+    margin-top: 70px;
+  }
+}
+
+@media (max-height: 800px) {
+  .mainMenu__contacts {
+    margin-top:30px;
+  }
+}
